@@ -1,3 +1,10 @@
+## [1.45.1](https://github.com/acn-r2d2/nautilus/compare/v1.45.0...v1.45.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** Update eclipse-temurin Docker tag to v25.0.5.1_2-jdk-noble ([06d21b1](https://github.com/acn-r2d2/nautilus/commit/06d21b128947236f4df7cd3a21848d30cbe035a7))
+
 # [1.45.0](https://github.com/acn-r2d2/nautilus/compare/v1.44.0...v1.45.0) (2026-11-19)
 
 
