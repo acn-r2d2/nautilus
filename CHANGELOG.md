@@ -1,3 +1,15 @@
+# [1.46.0](https://github.com/acn-r2d2/nautilus/compare/v1.45.1...v1.46.0) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** Update rust Docker tag to v1.100.1 ([c5ec0a9](https://github.com/acn-r2d2/nautilus/commit/c5ec0a93e1a2de9ab00cba263151d2fc8e364ee8))
+
+
+### Features
+
+* **deps:** Update Node.js to v26.14.0 ([ed42feb](https://github.com/acn-r2d2/nautilus/commit/ed42feb2e431fd0406952ff446d1825759fdd48f))
+
 ## [1.45.1](https://github.com/acn-r2d2/nautilus/compare/v1.45.0...v1.45.1) (2026-11-29)
 
 
