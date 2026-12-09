@@ -1,3 +1,15 @@
+# [1.47.0](https://github.com/acn-r2d2/nautilus/compare/v1.46.0...v1.47.0) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** Update golang Docker tag to v1.27.5 ([e750139](https://github.com/acn-r2d2/nautilus/commit/e7501398aab1b42e11fbf9ad75e5d90428bb27d3))
+
+
+### Features
+
+* update tools ([2bd0bcf](https://github.com/acn-r2d2/nautilus/commit/2bd0bcffff6141be193f5ec73af13ced621e1c99))
+
 # [1.46.0](https://github.com/acn-r2d2/nautilus/compare/v1.45.1...v1.46.0) (2026-12-04)
 
 
