@@ -1,3 +1,10 @@
+# [1.48.0](https://github.com/acn-r2d2/nautilus/compare/v1.47.0...v1.48.0) (2026-12-09)
+
+
+### Features
+
+* update sonar scanner cli ([4a6516a](https://github.com/acn-r2d2/nautilus/commit/4a6516a096569a0bedb2a54f75d1410c81da9f90))
+
 # [1.47.0](https://github.com/acn-r2d2/nautilus/compare/v1.46.0...v1.47.0) (2026-12-09)
 
 
