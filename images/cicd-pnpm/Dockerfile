@@ -1,4 +1,4 @@
-FROM node:26.14.0-trixie
+FROM node:26.15.0-trixie
 
 # Base tools come from the tools image (see images/tools/Dockerfile)
 RUN --mount=type=bind,source=bricks,target=/tmp/bricks \
