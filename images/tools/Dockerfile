@@ -3,6 +3,7 @@
 # Downloads all release binaries once. The other images copy what they need:
 #   COPY --from=tools / /
 #   COPY --from=tools /usr/local/bin/shfmt /usr/local/bin/shfmt
+#   COPY --from=tools /opt/clidriver /opt/clidriver   # IBM Db2 driver
 #
 # Build only via buildx bake (named context "tools"), not plain `docker build`.
 
@@ -18,6 +19,7 @@ ARG HELM_VERSION=4.3.3
 ARG KUBE_SCORE_VERSION=1.20.0
 ARG KUBECONFORM_VERSION=0.8.0
 ARG RYL_VERSION=0.30.0
+ARG DB2_CLI_VERSION=12.1.4
 
 SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
 
@@ -83,6 +85,12 @@ RUN source /usr/local/lib/lib.sh \
  && tar -xzf /tmp/ryl.tar.gz -C /rootfs/usr/local/bin ryl \
  && rm /tmp/ryl.tar.gz
 
+# IBM Db2 CLI driver (for go_ibm_db). The archive contains a top-level clidriver/ directory.
+RUN source /usr/local/lib/lib.sh \
+ && download "https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/odbc_cli/v${DB2_CLI_VERSION}/linuxx64_odbc_cli.tar.gz" /tmp/db2-cli.tar.gz \
+ && tar -xzf /tmp/db2-cli.tar.gz -C /rootfs/opt clidriver \
+ && rm /tmp/db2-cli.tar.gz
+
 # Smoke test: fails the build if an archive layout or asset name is wrong
 RUN export PATH="/rootfs/usr/local/bin:${PATH}" \
  && conftest --version \
@@ -94,7 +102,8 @@ RUN export PATH="/rootfs/usr/local/bin:${PATH}" \
  && kube-score version \
  && kubeconform -v \
  && ryl --version \
- && /rootfs/opt/sonar-scanner/bin/sonar-scanner --version
+ && /rootfs/opt/sonar-scanner/bin/sonar-scanner --version \
+ && test -f /rootfs/opt/clidriver/lib/libdb2.so
 
 # Final stage contains only the finished file tree
 FROM scratch AS tools

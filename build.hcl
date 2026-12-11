@@ -7,7 +7,7 @@ variable "VERSION" {
 }
 
 group "all" {
-  targets = ["cicd", "cicd-go", "cicd-rust", "cicd-k8s", "cicd-maven", "cicd-pnpm"]
+  targets = ["tools", "cicd", "cicd-go", "cicd-rust", "cicd-k8s", "cicd-maven", "cicd-pnpm"]
 }
 
 # All downloaded binaries are x86_64 builds, so every target is pinned to linux/amd64.
