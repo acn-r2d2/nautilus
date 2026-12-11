@@ -1,3 +1,11 @@
+# [1.49.0](https://github.com/acn-r2d2/nautilus/compare/v1.48.0...v1.49.0) (2026-12-11)
+
+
+### Features
+
+* **deps:** Update Node.js to v26.15.0 ([5cbcdad](https://github.com/acn-r2d2/nautilus/commit/5cbcdade522a3afc03796ea615d3ddbbf596ee05))
+* provide IBM DB2 cli driver ([b7f378d](https://github.com/acn-r2d2/nautilus/commit/b7f378d9fb3a12b3c322abd29e4fc2f913f12fd5))
+
 # [1.48.0](https://github.com/acn-r2d2/nautilus/compare/v1.47.0...v1.48.0) (2026-12-09)
 
 
