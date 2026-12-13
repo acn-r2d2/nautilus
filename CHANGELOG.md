@@ -1,3 +1,12 @@
+# [1.50.0](https://github.com/acn-r2d2/nautilus/compare/v1.49.0...v1.50.0) (2026-12-13)
+
+
+### Features
+
+* add renovate annotations ([f045aa9](https://github.com/acn-r2d2/nautilus/commit/f045aa958da51848d70566ee4c0c4bf460e0a146))
+* add workflow ([52652d9](https://github.com/acn-r2d2/nautilus/commit/52652d9901284885bd751385bb83556d75a66fac))
+* new maven installation ([da88993](https://github.com/acn-r2d2/nautilus/commit/da8899309ffe3e4d3148cb7ef622c7117a01525f))
+
 # [1.49.0](https://github.com/acn-r2d2/nautilus/compare/v1.48.0...v1.49.0) (2026-12-11)
 
 
