@@ -9,16 +9,27 @@
 
 FROM debian:13-slim AS fetch
 
+# renovate: datasource=github-releases depName=open-policy-agent/conftest extractVersion=^v(?<version>.*)$
 ARG CONFTEST_VERSION=0.71.1
+# renovate: datasource=github-releases depName=BurntSushi/ripgrep
 ARG RIPGREP_VERSION=16.0.0
+# renovate: datasource=github-releases depName=orhun/git-cliff extractVersion=^v(?<version>.*)$
 ARG GIT_CLIFF_VERSION=2.14.2
+# renovate: datasource=github-releases depName=SonarSource/sonar-scanner-cli versioning=loose
 ARG SONAR_SCANNER_CLI_VERSION=8.5.0.16571
+# renovate: datasource=github-releases depName=hadolint/hadolint extractVersion=^v(?<version>.*)$
 ARG HADOLINT_VERSION=2.16.1
+# renovate: datasource=github-releases depName=mvdan/sh extractVersion=^v(?<version>.*)$
 ARG SHFMT_VERSION=3.15.0
+# renovate: datasource=github-releases depName=helm/helm extractVersion=^v(?<version>.*)$
 ARG HELM_VERSION=4.3.3
+# renovate: datasource=github-releases depName=zegl/kube-score extractVersion=^v(?<version>.*)$
 ARG KUBE_SCORE_VERSION=1.20.0
+# renovate: datasource=github-releases depName=yannh/kubeconform extractVersion=^v(?<version>.*)$
 ARG KUBECONFORM_VERSION=0.8.0
+# renovate: datasource=github-releases depName=owenlamont/ryl extractVersion=^v(?<version>.*)$
 ARG RYL_VERSION=0.30.0
+# renovate: datasource=custom.ibm-db2-cli depName=db2-cli extractVersion=^v(?<version>\d+\.\d+\.\d+)/?$
 ARG DB2_CLI_VERSION=12.1.4
 
 SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
