@@ -1,3 +1,10 @@
+## [1.50.1](https://github.com/acn-r2d2/nautilus/compare/v1.50.0...v1.50.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency owenlamont/ryl to v0.30.1 ([#62](https://github.com/acn-r2d2/nautilus/issues/62)) ([7d96346](https://github.com/acn-r2d2/nautilus/commit/7d963466bb220e79a99e85fdc323cccd4a8da862))
+
 # [1.50.0](https://github.com/acn-r2d2/nautilus/compare/v1.49.0...v1.50.0) (2026-12-13)
 
 
