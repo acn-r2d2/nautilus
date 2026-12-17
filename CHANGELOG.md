@@ -1,3 +1,18 @@
+# [1.51.0](https://github.com/acn-r2d2/nautilus/compare/v1.50.1...v1.51.0) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** Update maven Docker tag to v3.10.3 ([#63](https://github.com/acn-r2d2/nautilus/issues/63)) ([7a5aee3](https://github.com/acn-r2d2/nautilus/commit/7a5aee3242a7cc26c09273a94265dd9e8841cbef))
+* fix IP problem ([18a234d](https://github.com/acn-r2d2/nautilus/commit/18a234d63c7f97e852a533e8e400761b87b31c3d))
+
+
+### Features
+
+* add curl option ([a1ce15e](https://github.com/acn-r2d2/nautilus/commit/a1ce15e8d77753fcf3ca0f11a9f1b3a4378b41d0))
+* **deps:** Update dependency Orange-OpenSource/hurl to v8.1.0 ([#64](https://github.com/acn-r2d2/nautilus/issues/64)) ([a6fbfa8](https://github.com/acn-r2d2/nautilus/commit/a6fbfa8c727825a827675e7d8f9a7afd4d757550))
+* install hurl ([8c4a2b0](https://github.com/acn-r2d2/nautilus/commit/8c4a2b002362d3c9a303d15774e6e98ca9fa91ae))
+
 ## [1.50.1](https://github.com/acn-r2d2/nautilus/compare/v1.50.0...v1.50.1) (2026-12-13)
 
 
