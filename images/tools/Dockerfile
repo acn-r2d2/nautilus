@@ -31,11 +31,13 @@ ARG KUBECONFORM_VERSION=0.8.0
 ARG RYL_VERSION=0.30.1
 # renovate: datasource=custom.ibm-db2-cli depName=db2-cli extractVersion=^v(?<version>\d+\.\d+\.\d+)/?$
 ARG DB2_CLI_VERSION=12.1.4
+# renovate: datasource=github-releases depName=Orange-OpenSource/hurl
+ARG HURL_VERSION=8.0.0
 
 SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
 
 RUN apt-get update \
- && apt-get install -y --no-install-recommends ca-certificates curl tar gzip unzip \
+ && apt-get install -y --no-install-recommends ca-certificates curl tar gzip unzip libcurl4t64 libxml2 \
  && rm -rf /var/lib/apt/lists/* \
  && mkdir -p /rootfs/usr/local/bin /rootfs/opt
 
@@ -102,6 +104,12 @@ RUN source /usr/local/lib/lib.sh \
  && tar -xzf /tmp/db2-cli.tar.gz -C /rootfs/opt clidriver \
  && rm /tmp/db2-cli.tar.gz
 
+# Dynamically linked: target images need libcurl4t64 and libxml2
+RUN source /usr/local/lib/lib.sh \
+ && download "https://github.com/Orange-OpenSource/hurl/releases/download/${HURL_VERSION}/hurl-${HURL_VERSION}-x86_64-unknown-linux-gnu.tar.gz" /tmp/hurl.tar.gz \
+ && tar -xzf /tmp/hurl.tar.gz -C /rootfs/usr/local/bin --strip-components=2 --wildcards '*/bin/hurl' '*/bin/hurlfmt' \
+ && rm /tmp/hurl.tar.gz
+
 # Smoke test: fails the build if an archive layout or asset name is wrong
 RUN export PATH="/rootfs/usr/local/bin:${PATH}" \
  && conftest --version \
@@ -114,6 +122,8 @@ RUN export PATH="/rootfs/usr/local/bin:${PATH}" \
  && kubeconform -v \
  && ryl --version \
  && /rootfs/opt/sonar-scanner/bin/sonar-scanner --version \
+ && hurl --version \
+ && hurlfmt --version \
  && test -f /rootfs/opt/clidriver/lib/libdb2.so
 
 # Final stage contains only the finished file tree
