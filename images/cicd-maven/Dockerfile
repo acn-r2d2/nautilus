@@ -1,4 +1,4 @@
-FROM maven:3.10.2 AS maven
+FROM maven:3.10.3 AS maven
 
 FROM eclipse-temurin:25.0.5.1_2-jdk-noble
 
