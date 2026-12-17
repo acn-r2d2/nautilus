@@ -98,9 +98,16 @@ RUN source /usr/local/lib/lib.sh \
  && tar -xzf /tmp/ryl.tar.gz -C /rootfs/usr/local/bin ryl \
  && rm /tmp/ryl.tar.gz
 
-# IBM Db2 CLI driver (for go_ibm_db). The archive contains a top-level clidriver/ directory.
+ARG IBM_DHE_SITE=public.dublindata.ibm.com
 RUN source /usr/local/lib/lib.sh \
- && download "https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/odbc_cli/v${DB2_CLI_VERSION}/linuxx64_odbc_cli.tar.gz" /tmp/db2-cli.tar.gz \
+ && resolve=() \
+ && if [ -n "${IBM_DHE_SITE}" ]; then \
+      ip="$(getent ahostsv4 "${IBM_DHE_SITE}" | awk 'NR==1 {print $1}')"; \
+      [ -n "${ip}" ] || { echo "Could not resolve ${IBM_DHE_SITE}" >&2; exit 1; }; \
+      echo "Using ${IBM_DHE_SITE} (${ip}) for public.dhe.ibm.com"; \
+      resolve=(--resolve "public.dhe.ibm.com:443:${ip}"); \
+    fi \
+ && download "https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/odbc_cli/v${DB2_CLI_VERSION}/linuxx64_odbc_cli.tar.gz" /tmp/db2-cli.tar.gz "${resolve[@]}" \
  && tar -xzf /tmp/db2-cli.tar.gz -C /rootfs/opt clidriver \
  && rm /tmp/db2-cli.tar.gz
 
