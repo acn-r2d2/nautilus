@@ -32,7 +32,7 @@ ARG RYL_VERSION=0.30.1
 # renovate: datasource=custom.ibm-db2-cli depName=db2-cli extractVersion=^v(?<version>\d+\.\d+\.\d+)/?$
 ARG DB2_CLI_VERSION=12.1.4
 # renovate: datasource=github-releases depName=Orange-OpenSource/hurl
-ARG HURL_VERSION=8.0.0
+ARG HURL_VERSION=8.1.0
 
 SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
 
