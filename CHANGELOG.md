@@ -1,3 +1,10 @@
+## [1.51.1](https://github.com/acn-r2d2/nautilus/compare/v1.51.0...v1.51.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** Update Node.js to v26.15.1 ([#65](https://github.com/acn-r2d2/nautilus/issues/65)) ([52c9b89](https://github.com/acn-r2d2/nautilus/commit/52c9b895d0f0a60170bb44f0bdd641ee2112685d))
+
 # [1.51.0](https://github.com/acn-r2d2/nautilus/compare/v1.50.1...v1.51.0) (2026-12-17)
 
 
