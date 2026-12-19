@@ -18,7 +18,7 @@ ARG GIT_CLIFF_VERSION=2.14.2
 # renovate: datasource=github-releases depName=SonarSource/sonar-scanner-cli versioning=loose
 ARG SONAR_SCANNER_CLI_VERSION=8.5.0.16571
 # renovate: datasource=github-releases depName=hadolint/hadolint extractVersion=^v(?<version>.*)$
-ARG HADOLINT_VERSION=2.16.1
+ARG HADOLINT_VERSION=2.17.0
 # renovate: datasource=github-releases depName=mvdan/sh extractVersion=^v(?<version>.*)$
 ARG SHFMT_VERSION=3.15.0
 # renovate: datasource=github-releases depName=helm/helm extractVersion=^v(?<version>.*)$
