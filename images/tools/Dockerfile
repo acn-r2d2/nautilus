@@ -28,7 +28,7 @@ ARG KUBE_SCORE_VERSION=1.20.0
 # renovate: datasource=github-releases depName=yannh/kubeconform extractVersion=^v(?<version>.*)$
 ARG KUBECONFORM_VERSION=0.8.0
 # renovate: datasource=github-releases depName=owenlamont/ryl extractVersion=^v(?<version>.*)$
-ARG RYL_VERSION=0.30.1
+ARG RYL_VERSION=0.31.0
 # renovate: datasource=custom.ibm-db2-cli depName=db2-cli extractVersion=^v(?<version>\d+\.\d+\.\d+)/?$
 ARG DB2_CLI_VERSION=12.1.4
 # renovate: datasource=github-releases depName=Orange-OpenSource/hurl
