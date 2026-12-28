@@ -1,3 +1,10 @@
+# [1.54.0](https://github.com/acn-r2d2/nautilus/compare/v1.53.0...v1.54.0) (2026-12-28)
+
+
+### Features
+
+* **deps:** Update dependency hadolint/hadolint to v2.18.0 ([#68](https://github.com/acn-r2d2/nautilus/issues/68)) ([5257579](https://github.com/acn-r2d2/nautilus/commit/52575794fcb52b2ea6e77ea556562440b8a46d25))
+
 # [1.53.0](https://github.com/acn-r2d2/nautilus/compare/v1.52.0...v1.53.0) (2026-12-24)
 
 
