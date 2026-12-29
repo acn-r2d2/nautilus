@@ -1,3 +1,10 @@
+# [1.55.0](https://github.com/acn-r2d2/nautilus/compare/v1.54.0...v1.55.0) (2026-12-29)
+
+
+### Features
+
+* **deps:** Update rust Docker tag to v1.101.0 ([#69](https://github.com/acn-r2d2/nautilus/issues/69)) ([f82544b](https://github.com/acn-r2d2/nautilus/commit/f82544b8f30b94c6af14154b3849c77e7c77987f))
+
 # [1.54.0](https://github.com/acn-r2d2/nautilus/compare/v1.53.0...v1.54.0) (2026-12-28)
 
 
