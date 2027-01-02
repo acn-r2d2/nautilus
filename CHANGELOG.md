@@ -1,3 +1,11 @@
+# [1.57.0](https://github.com/acn-r2d2/nautilus/compare/v1.56.0...v1.57.0) (2027-01-02)
+
+
+### Features
+
+* **deps:** Update dependency hadolint/hadolint to v2.20.0 ([#71](https://github.com/acn-r2d2/nautilus/issues/71)) ([d314b5d](https://github.com/acn-r2d2/nautilus/commit/d314b5d1a33ac9660aa0f95e42ce52dbc7ef6c1b))
+* **deps:** Update dependency owenlamont/ryl to v0.32.0 ([#72](https://github.com/acn-r2d2/nautilus/issues/72)) ([f94bd22](https://github.com/acn-r2d2/nautilus/commit/f94bd2294826be6e352887b628ce971e9da0db13))
+
 # [1.56.0](https://github.com/acn-r2d2/nautilus/compare/v1.55.0...v1.56.0) (2026-12-30)
 
 
